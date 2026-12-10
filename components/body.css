@@ -1,0 +1,21 @@
+body {
+  margin-top: 120px;
+  flex: auto;
+}
+
+button {
+  size: 200px;
+}
+
+.quiz-card {
+  size: 400px;
+  border-color: rgb(225, 255, 127);
+  background-color: bisque;
+  padding-left: 1px;
+  padding-right: 1px;
+  padding-bottom: 1px;
+  padding-top: 1px;
+  list-style: none;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
