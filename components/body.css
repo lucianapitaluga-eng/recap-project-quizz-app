@@ -1,9 +1,10 @@
 body {
   flex: auto;
+  background-color: rgb(182, 105, 255);
 }
 
 button {
-  size: 200px;
+  size: 300px;
   border-radius: 20px;
   background-color: rgb(155, 255, 127);
 }
@@ -23,17 +24,21 @@ button {
   width: 40px;
   height: auto;
   position: absolute;
-  right: 5px;
-  top: 5px;
+  right: 16px;
+  top: 16px;
 }
 
 .bird-photo {
   width: 200px;
   height: auto;
+  border-color: orangered;
+  border-width: 10px;
+  align-items: center;
 }
 
 ul {
   padding: 0;
   margin: 16px;
   margin-top: 120px;
+  margin-bottom: 100px;
 }

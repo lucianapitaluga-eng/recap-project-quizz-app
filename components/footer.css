@@ -1,0 +1,15 @@
+.icon-footer {
+  width: 40px;
+  color: black;
+}
+
+footer {
+  background-color: rgb(255, 120, 70);
+  position: fixed;
+  bottom: 0;
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  margin-top: 5px;
+  padding-bottom: 5px;
+}
