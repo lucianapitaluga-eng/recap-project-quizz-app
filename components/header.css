@@ -1,0 +1,9 @@
+header {
+  background-color: rgb(180, 255, 127);
+  font-family: "Courier New", Courier, monospace;
+  padding-top: 1px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  text-align: center;
+}

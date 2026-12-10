@@ -1,10 +1,2 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Verdana;
-  padding: 40px;
-  margin: 0 auto;
-  max-width: 1200px;
-}
+@import "./globals.css";
+@import "components/header.css";
