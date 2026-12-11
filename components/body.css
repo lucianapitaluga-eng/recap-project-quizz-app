@@ -3,15 +3,15 @@ body {
   background-color: rgb(182, 105, 255);
 }
 
-button {
-  size: 300px;
-  border-radius: 20px;
-  background-color: rgb(155, 255, 127);
+.answer-button {
+  size: 2;
+  border-radius: px;
 }
 
 .quiz-card {
   size: 400px;
-  border-color: rgb(225, 255, 127);
+  border-color: rgb(7, 7, 7);
+  border-width: 3px;
   background-color: bisque;
   padding: 10px;
   list-style: none;
@@ -21,24 +21,81 @@ button {
 }
 
 .icon-card {
-  width: 40px;
+  width: 30px;
   height: auto;
   position: absolute;
   right: 16px;
   top: 16px;
+  padding-bottom: 24px;
 }
 
 .bird-photo {
   width: 200px;
-  height: auto;
-  border-color: orangered;
-  border-width: 10px;
-  align-items: center;
+  height: 200px;
+  object-fit: cover;
 }
 
-ul {
+.card-list {
   padding: 0;
   margin: 16px;
   margin-top: 120px;
   margin-bottom: 100px;
+  flex-wrap: wrap;
+}
+
+.green-tag {
+  font-size: small;
+  text-align: center;
+  height: 26px;
+  background-color: hwb(183 55% 10%);
+  border-radius: 20px;
+  padding: 6px;
+}
+
+.purple-tag {
+  font-size: small;
+  text-align: center;
+  height: 26px;
+  background-color: hwb(294 66% 3%);
+  border-radius: 20px;
+  padding: 6px;
+}
+
+.orange-tag {
+  font-size: small;
+  text-align: center;
+  height: 26px;
+  background-color: hwb(25 60% 2%);
+  border-radius: 20px;
+  padding: 6px;
+}
+
+.button-tag {
+  font-size: small;
+  text-align: center;
+  font-weight: bold;
+  height: 26px;
+  background-color: hwb(93 50% 0%);
+  border-radius: 10px;
+  border-color: black;
+  padding: 6px;
+}
+
+.tag-list {
+  padding-top: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+summary {
+  list-style: none;
+}
+
+.button-tag:hover {
+  background-color: aquamarine;
+  transition: 0.2s;
+  cursor: pointer;
 }
