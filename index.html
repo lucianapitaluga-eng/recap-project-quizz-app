@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pidgeon quizz app</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="./index.js" defer></script>
   </head>
   <body>
     <header>
@@ -14,12 +15,11 @@
       <ul class="card-list">
         <li class="quiz-card">
           <img class="bird-photo" src="./assets/1-Lesser-Cornell.jpeg" />
-          <img
-            class="icon-card"
-            src="./assets/Bookmark-Line--Streamline-Mingcute.svg"
-            alt="save-icon"
-          />
+          <button type="button" class="save-button" data-js="save-button">
+            <img src="./assets/Bookmark-Line.svg" alt="save" />
+          </button>
           <h4>How many species of bird of paradise are registered?</h4>
+
           <details>
             <summary class="answer-button">
               <span class="button-tag"> see answer </span>
@@ -64,7 +64,7 @@
           />
           <img
             class="icon-card"
-            src="./assets/Bookmark-Line--Streamline-Mingcute.svg"
+            src="./assets/Bookmark-Line.svg"
             alt="save-icon"
           />
           <h4>What mechanisms do birds use to migrate?</h4>
@@ -91,10 +91,7 @@
         />
       </a>
       <a href="./saved.html">
-        <img
-          class="icon-footer"
-          src="./assets/Bookmark-Line--Streamline-Mingcute.svg"
-        />
+        <img class="icon-footer" src="./assets/Bookmark-Line.svg" />
       </a>
       <img
         class="icon-footer"
