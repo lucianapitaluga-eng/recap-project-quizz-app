@@ -99,3 +99,20 @@ summary {
   transition: 0.2s;
   cursor: pointer;
 }
+
+.save-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.save-button img {
+  width: 30px;
+  height: auto;
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  padding-bottom: 24px;
+}
