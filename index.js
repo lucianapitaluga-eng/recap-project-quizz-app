@@ -22,3 +22,7 @@ answerButton.addEventListener("click", () => {
 
   answerButton.textContent = isAnswerVisible ? "see answer" : "hide answer";
 });
+
+const yourQuestion = document.querySelector('[data-js="your-question"]');
+const yourAnswer = document.querySelector('[data-js="your-answer"]');
+const addTags = document.querySelector('[data-js="add-tags"]');
